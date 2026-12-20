@@ -26,7 +26,7 @@ Download [Data](https://drive.google.com/file/d/16ha-UeU2uLZu7YNYPXw-I1yIHyav2E0
 
 ## Testing
     python editing_testset.py --mode eyes --network ckpt_eyes_10.pth --overlap_weight 0.5
-    #python editing_testset.py --mode eyes --network ckpt_nose_10.pth --overlap_weight 0.4 --target_image 64
+    #python editing_testset.py --mode nose --network ckpt_nose_10.pth --overlap_weight 0.4 --target_image 64
 
 
 
