@@ -19,6 +19,9 @@ put [pretrained_model](https://drive.google.com/file/d/1N4y3leKEF7rbMVNbpYUYtNna
 Download [Data](https://drive.google.com/file/d/16ha-UeU2uLZu7YNYPXw-I1yIHyav2E0O/view?usp=drive_link) for training and testing
 
 ## Training requires about 40 minutes on single A6000 GPU
+
+The examples below use the defaults from `train_ffacenerf.py`: `--iterations 5000` and `--lr 0.01`. The latter sets the maximum learning rate for the OneCycleLR scheduler.
+
     python train_ffacenerf.py --mode eyes
     #python train_ffacenerf.py --mode nose
     #python train_ffacenerf.py --mode chin
