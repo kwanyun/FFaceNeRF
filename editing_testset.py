@@ -284,6 +284,7 @@ def denormalize_plane(planes, mean, var):
 
 
 if __name__ == "__main__":
+    torch.manual_seed(args.seed)
     test_list =  list(args.target_image) if isinstance(args.target_image, list) else [int(args.target_image)]
     
     lpips_loss = lpips.LPIPS(net='vgg').to(device)
