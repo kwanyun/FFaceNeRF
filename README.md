@@ -32,7 +32,9 @@ Download [Data](https://drive.google.com/file/d/16ha-UeU2uLZu7YNYPXw-I1yIHyav2E0
 
 In the original CVPR paper, the test set comprised 22 samples; in this public repository, we expanded it to 41 for the testing.
 
-    python evaluate.py
+    python evaluate.py --network networks/ckpt_eyes_10.pth
+
+Replace `networks/ckpt_eyes_10.pth` with the path to the checkpoint you have actually trained or obtained, relative to the repository root.
 
 #### We would like to thank EG3D and NeRFFaceEditing for open-source video interpolation model
 
